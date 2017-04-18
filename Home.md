@@ -9,6 +9,8 @@ Welcome to the Image_Classification_Udacity_Deep_Learning wiki!
 A neural network is a graph of mathematical functions such as linear combinations and activation functions. The graph consists of nodes, and edges. Nodes in each layer (except for nodes in the input layer) perform mathematical functions using inputs from nodes in the previous layers. For example, a node could represent f(x,y)=x+y, where x and y are input values from nodes in the previous layer.Similarly, each node creates an output value which may be passed to nodes in the next layer. The output value from the output layer does not get passed to a future layer (last layer!) Layers between the input layer and the output layer are called hidden layers.
 How to Make a Neural Network - Intro to Deep Learning #2 [video link](https://youtu.be/p69khggr1Jo?list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
 Excellent summary on the nature of the code [link](http://natureofcode.com/book/chapter-10-neural-networks/)
+in Python code [link](https://iamtrask.github.io/2015/07/27/python-network-part2/)
+
 
 
 
