@@ -11,7 +11,7 @@ How to Make a Neural Network - Intro to Deep Learning #2 [video link](https://yo
 Excellent summary on the nature of the code [link](http://natureofcode.com/book/chapter-10-neural-networks/)
 in Python code [link](https://iamtrask.github.io/2015/07/27/python-network-part2/)
 ### Intro Tensorflow: TensorFlow Neural Network Lab [github link](https://github.com/udacity/deep-learning/blob/master/intro-to-tensorflow/intro_to_tensorflow.ipynb) and video[link](https://www.youtube.com/watch?v=4urPuRoT1sE&index=4&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
-### Basic theory: Training Your Logistic Classifier [video link](https://www.youtube.com/watch?v=WQsdr1EJgz8), One Hot Encoding [video](https://www.youtube.com/watch?v=phYsxqlilUk) Transforming your labels into one-hot encoded vectors is pretty simple with scikit-learn using LabelBinarizer, Minimizing Cross-Entropy [video](https://www.youtube.com/watch?v=YrDMXFhvh9E),
+### Basic theory: Training Your Logistic Classifier [video link](https://www.youtube.com/watch?v=WQsdr1EJgz8), One Hot Encoding [video](https://www.youtube.com/watch?v=phYsxqlilUk) Transforming your labels into one-hot encoded vectors is pretty simple with scikit-learn using LabelBinarizer, Minimizing Cross-Entropy [video](https://www.youtube.com/watch?v=YrDMXFhvh9E), Normalized Inputs And Initial Weights [video link](https://www.youtube.com/watch?v=WaHQ9-UXIIg), 
 
 
 
