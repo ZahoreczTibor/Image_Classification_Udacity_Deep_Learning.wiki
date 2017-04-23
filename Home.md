@@ -12,6 +12,16 @@ Excellent summary on the nature of the code [link](http://natureofcode.com/book/
 in Python code [link](https://iamtrask.github.io/2015/07/27/python-network-part2/)
 ### Intro Tensorflow: TensorFlow Neural Network Lab [github link](https://github.com/udacity/deep-learning/blob/master/intro-to-tensorflow/intro_to_tensorflow.ipynb) and video[link](https://www.youtube.com/watch?v=4urPuRoT1sE&index=4&list=PL2-dafEMk2A7YdKv4XfKpfbTH5z6rEEj3)
 ### Basic theory: Training Your Logistic Classifier [video link](https://www.youtube.com/watch?v=WQsdr1EJgz8), One Hot Encoding [video](https://www.youtube.com/watch?v=phYsxqlilUk) Transforming your labels into one-hot encoded vectors is pretty simple with scikit-learn using LabelBinarizer, Minimizing Cross-Entropy [video](https://www.youtube.com/watch?v=YrDMXFhvh9E), Normalized Inputs And Initial Weights [video link](https://www.youtube.com/watch?v=WaHQ9-UXIIg), 
+### Data Preparation - How to Make Data Amazing - Intro to Deep Learning #5 [video](https://www.youtube.com/watch?v=koiTTim4M-s), How to Simplify Your Dataset Easily [video](https://www.youtube.com/watch?v=K796Ae4gLlY),
+
+### TensorFlow ReLUs
+TensorFlow provides the ReLU function as tf.nn.relu(), as shown below.
+# Hidden Layer with ReLU activation function
+hidden_layer = tf.add(tf.matmul(features, hidden_weights), hidden_biases)
+hidden_layer = tf.nn.relu(hidden_layer)
+output = tf.add(tf.matmul(hidden_layer, output_weights), output_biases)
+### Deep Neural Network in TensorFlow [github](https://github.com/aymericdamien/TensorFlow-Examples)
+
 
 
 
