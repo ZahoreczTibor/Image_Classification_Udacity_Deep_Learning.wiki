@@ -21,7 +21,7 @@ hidden_layer = tf.add(tf.matmul(features, hidden_weights), hidden_biases)
 hidden_layer = tf.nn.relu(hidden_layer)
 output = tf.add(tf.matmul(hidden_layer, output_weights), output_biases)
 ### Deep Neural Network in TensorFlow [github](https://github.com/aymericdamien/TensorFlow-Examples)
-### Dropout concept [video](https://www.youtube.com/watch?v=6DcImJS8uV8)
+### Dropout concept [video](https://www.youtube.com/watch?v=6DcImJS8uV8) - Dropout is a regularization technique for reducing overfitting. The technique temporarily drops units (artificial neurons) from the network, along with all of those units' incoming and outgoing connections. [link](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
 
 
 
