@@ -22,7 +22,9 @@ hidden_layer = tf.nn.relu(hidden_layer)
 output = tf.add(tf.matmul(hidden_layer, output_weights), output_biases)
 ### Deep Neural Network in TensorFlow [github](https://github.com/aymericdamien/TensorFlow-Examples)
 ### Dropout concept [video](https://www.youtube.com/watch?v=6DcImJS8uV8) - Dropout is a regularization technique for reducing overfitting. The technique temporarily drops units (artificial neurons) from the network, along with all of those units' incoming and outgoing connections. [link](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf), Convolution layer design [video](https://www.youtube.com/watch?v=FG7M9tWH2nQ).
-### How to Make an Image Classifier - Intro to Deep Learning #6 [video](https://www.youtube.com/watch?v=cAICT4Al5Ow),
+### How to Make an Image Classifier - Intro to Deep Learning #6 [video](https://www.youtube.com/watch?v=cAICT4Al5Ow), on github [link](https://github.com/llSourcell/how_to_make_an_image_classifier/blob/master/demo.ipynb), live section[link](https://www.youtube.com/watch?v=APmF6qE3Vjc)
+## Image classification project on Udacity [link](https://www.youtube.com/watch?v=awEYy2Df3hg)
+
 
 
 
