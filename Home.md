@@ -16,12 +16,13 @@ in Python code [link](https://iamtrask.github.io/2015/07/27/python-network-part2
 
 ### TensorFlow ReLUs
 TensorFlow provides the ReLU function as tf.nn.relu(), as shown below.
-# Hidden Layer with ReLU activation function
+### Hidden Layer with ReLU activation function
 hidden_layer = tf.add(tf.matmul(features, hidden_weights), hidden_biases)
 hidden_layer = tf.nn.relu(hidden_layer)
 output = tf.add(tf.matmul(hidden_layer, output_weights), output_biases)
 ### Deep Neural Network in TensorFlow [github](https://github.com/aymericdamien/TensorFlow-Examples)
-### Dropout concept [video](https://www.youtube.com/watch?v=6DcImJS8uV8) - Dropout is a regularization technique for reducing overfitting. The technique temporarily drops units (artificial neurons) from the network, along with all of those units' incoming and outgoing connections. [link](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf), Convolution layer design [video](https://www.youtube.com/watch?v=FG7M9tWH2nQ),
+### Dropout concept [video](https://www.youtube.com/watch?v=6DcImJS8uV8) - Dropout is a regularization technique for reducing overfitting. The technique temporarily drops units (artificial neurons) from the network, along with all of those units' incoming and outgoing connections. [link](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf), Convolution layer design [video](https://www.youtube.com/watch?v=FG7M9tWH2nQ).
+### How to Make an Image Classifier - Intro to Deep Learning #6 [video](https://www.youtube.com/watch?v=cAICT4Al5Ow),
 
 
 
